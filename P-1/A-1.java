@@ -1,0 +1,5 @@
+public class DailyPlan {
+    public static void main(String[] args) {
+        System.out.println("Welcome to Daily Study Planner");
+    }
+}
