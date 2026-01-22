@@ -1,0 +1,32 @@
+package com.service;
+
+import com.model.Student;
+import com.repository.StudentRepository;
+
+import java.util.List;
+
+public class StudentService {
+
+		private StudentRepository repository = new StudentRepository();
+
+		public List<Student> getAllStudents() {
+				return repository.findAll();
+		}
+
+		public void addStudent(Student student) {
+			repository.save(student);
+		}
+
+		public Student getStudentById(int id) {
+			return repository.findById(id);
+		}
+
+		public boolean deleteStudentById(int id) {
+			return repository.deleteById(id);
+		}
+		
+		public boolean updateStudent(int id, Student student) {
+			return repository.updateStudent(id, student);
+		}
+		
+}
